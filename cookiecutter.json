@@ -1,0 +1,13 @@
+{
+  "project_name": "my-bio-tool",
+  "project_slug": "{{ cookiecutter.project_name | replace('-', '_') }}",
+  "package_name": "{{ cookiecutter.project_slug }}",
+  "description": "A bioinformatics CLI tool",
+  "author_name": "Troy Sincomb",
+  "author_email": "troysincomb@gmail.com",
+  "github_username": "tmsincomb",
+  "python_min_version": "3.9",
+  "license": "MIT",
+  "cli_framework": "click",
+  "include_example_fasta": "yes"
+}
